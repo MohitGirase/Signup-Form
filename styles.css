@@ -1,0 +1,287 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-weight: normal;
+}
+
+.container{
+    width: 60vw;
+    height: 80vh;
+    margin-left: 300px;
+    margin-top: 100px;
+    padding: 20px;
+    text-align: left;
+}
+
+.form{
+    display: block;
+    margin-top: 10px;
+}
+
+.header{
+    font-size: 45px
+}
+.label{
+    display: inline-block;
+    width: 100%;
+    border: none;
+    margin-top: 10px;
+    padding: 10px 0px;
+}
+
+.label::placeholder{
+    color: rgb(255, 255, 255);
+    font-weight: 200;
+}
+.label:focus{
+    outline: none;
+}
+
+button{
+    border:none;
+    width: 18%;
+    padding: 10px;
+    background-color: white;
+    color: black;
+}
+
+input[type="date"] {
+    font-size: 12px;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    font-weight: 200;
+}
+
+input[type="radio"] {
+  appearance: none;            
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 12px;
+  height: 12px;
+  border: 1px solid white;     
+  border-radius: 50%;          
+  background-color: black;  
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+input[type="radio"]:checked {
+  background-color: white;
+  border-color: black;
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 15px;
+  height: 15px;
+  border: 1px solid white;       
+  background-color: black;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  vertical-align: middle;
+}
+
+
+input[type="checkbox"]:checked {
+  background-color: white;
+  border-color: black;
+}
+
+input[type="radio"]:hover,
+input[type="checkbox"]:hover {
+  box-shadow: 0 0 4px white;
+}
+
+label{
+    font-size: 14px;
+    font-weight: 200;
+    margin-right: 30px;
+}
+
+hr {
+  border: none;             
+  height: 1px;              
+  background-color: white; 
+  opacity: 0.5;                  
+} */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(0, 0, 0);
+  color: rgb(255, 254, 254);
+  font-family: 'Poppins', sans-serif;
+  font-weight: normal;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 60vw;
+  height: auto;
+  margin: 100px auto;
+  padding: 20px;
+  text-align: left;
+}
+
+/* Responsiveness for smaller screens */
+@media (max-width: 1024px) {
+  .container {
+    width: 80vw;
+    margin: 80px auto;
+  }
+
+  .header {
+    font-size: 38px;
+  }
+
+  button {
+    width: 25%;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 90vw;
+    margin: 60px auto;
+    padding: 15px;
+  }
+
+  .header {
+    font-size: 32px;
+  }
+
+  button {
+    width: 40%;
+    padding: 10px;
+  }
+
+  label {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: 95vw;
+    margin: 40px auto;
+    padding: 10px;
+  }
+
+  .header {
+    font-size: 28px;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 10px;
+  }
+}
+
+.form {
+  display: block;
+  margin-top: 10px;
+}
+
+.header {
+  font-size: 45px;
+}
+
+.label {
+  display: inline-block;
+  width: 100%;
+  border: none;
+  margin-top: 10px;
+  padding: 10px 0px;
+}
+
+.label::placeholder {
+  color: rgb(255, 255, 255);
+  font-weight: 200;
+}
+
+.label:focus {
+  outline: none;
+}
+
+button {
+  border: none;
+  width: 18%;
+  padding: 10px;
+  background-color: white;
+  color: black;
+}
+
+input[type="date"] {
+  font-size: 12px;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  font-weight: 200;
+}
+
+input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 12px;
+  height: 12px;
+  border: 1px solid white;
+  border-radius: 50%;
+  background-color: black;
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+input[type="radio"]:checked {
+  background-color: white;
+  border-color: black;
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 15px;
+  height: 15px;
+  border: 1px solid white;
+  background-color: black;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  vertical-align: middle;
+}
+
+input[type="checkbox"]:checked {
+  background-color: white;
+  border-color: black;
+}
+
+input[type="radio"]:hover,
+input[type="checkbox"]:hover {
+  box-shadow: 0 0 4px white;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 200;
+  margin-right: 30px;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-color: white;
+  opacity: 0.5;
+}
